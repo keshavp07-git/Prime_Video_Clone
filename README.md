@@ -1,4 +1,4 @@
-# Amazon Prime Clone Deployment Project
+# Amazon Prime Clone Deployment Project Architecture Overview
 
 ![Architecture Overview](./Screenshots/1.jpeg)
 
