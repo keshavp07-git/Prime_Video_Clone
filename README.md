@@ -1,6 +1,6 @@
 # Amazon Prime Clone Deployment Project
 
-![Pipeline Overview](./Screenshots/1.gif)
+![Architecture Overview](./Screenshots/1.jpeg)
 
 ## Table of Contents
 - [Project Overview](#project-overview)
